@@ -204,14 +204,39 @@
             <div class="about-grid">
 
                 <div class="about-card profile-card">
-                    <div class="profile-photo">
+                    <div class="profile-photo" id="profilePhoto">
                         <span class="profile-glow" aria-hidden="true"></span>
+                        <span class="profile-initials" aria-hidden="true">TJ</span>
                         <img
+                            id="profileImage"
+                            class="profile-image"
                             src="https://avatars.githubusercontent.com/u/286790928?v=4"
                             alt="Profile picture of Terdoo Jedidiah"
                             loading="lazy"
                             width="320" height="320">
                     </div>
+
+                    <div class="profile-actions">
+                        <input
+                            type="file"
+                            id="profileUpload"
+                            class="visually-hidden"
+                            accept="image/png, image/jpeg, image/webp, image/gif">
+                        <label for="profileUpload" class="profile-btn">
+                            <span aria-hidden="true">↑</span>
+                            <span id="profileUploadLabel">Upload photo</span>
+                        </label>
+                        <button
+                            type="button"
+                            class="profile-btn profile-btn-ghost"
+                            id="profileRemove"
+                            hidden>
+                            <span aria-hidden="true">×</span>
+                            <span>Remove</span>
+                        </button>
+                    </div>
+
+                    <p class="profile-hint" id="profileHint" role="status" aria-live="polite"></p>
 
                     <div class="profile-meta">
                         <h3>Terdoo Jedidiah</h3>
